@@ -1,11 +1,18 @@
-# bookchaowalit-ai-art-gallery-frontend
+# AI Art Gallery
 
-Portfolio project: **ai-art-gallery** — part of the 101 Projects challenge.
+Generated art cards with filters and favorites.
 
-Live: https://ai-art-gallery.bookchaowalit.com
+## Features
+- Interactive demo
 
-## Related
+## Limitations
+- Not production ML/SaaS
 
-- **Mobile App:** [bookchaowalit-ai-art-gallery-mobile](https://github.com/bookchaowalit-mobile/bookchaowalit-ai-art-gallery-mobile)
-- **Portfolio:** [bookchaowalit.com](https://bookchaowalit.com)
+## Run
+```bash
+npm install
+npm run dev
+```
 
+## Honesty
+Portfolio demo. Not multi-tenant SaaS. Prefer local-only state over fake production claims.
