@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Neon alley</title>
+  <desc id="desc">A rainy cyberpunk alley with cyan and magenta light.</desc>
+  <rect width="1200" height="900" fill="#080b16"/>
+  <path d="M0 140h1200v570H0z" fill="#111a36"/>
+  <path d="M0 310 270 220v490H0zm1200 0-270-90v490h270z" fill="#151f3c"/>
+  <path d="M0 710h1200L760 480H440z" fill="#0a0d1b"/>
+  <path d="m440 480 160 45-160 18zm320 0-160 45 160 18z" fill="#19234b"/>
+  <path d="M58 420h225v125H58z" fill="#e9278d"/>
+  <path d="M70 435h201v27H70zm0 46h150v18H70z" fill="#f6e763"/>
+  <path d="M918 360h216v170H918z" fill="#18dce3"/>
+  <path d="M939 385h176v28H939zm0 51h122v20H939z" fill="#07101d"/>
+  <path d="M435 330h330v170H435z" fill="#111" stroke="#e9278d" stroke-width="8"/>
+  <path d="M470 366h260v8H470zm0 28h198v8H470zm0 28h234v8H470z" fill="#18dce3"/>
+  <path d="M170 630v-96m-48 118v-70m920 56v-122m-50 136v-82" stroke="#e9278d" stroke-width="7"/>
+  <g stroke="#5274a8" stroke-width="2" opacity=".7"><path d="M50 760h1100M160 805h880M260 850h680"/><path d="M210 710 330 900M430 710 490 900M990 710 870 900M770 710 710 900"/></g>
+  <g fill="#f6e763" opacity=".7"><circle cx="340" cy="105" r="3"/><circle cx="804" cy="185" r="4"/><circle cx="1084" cy="112" r="3"/></g>
+</svg>

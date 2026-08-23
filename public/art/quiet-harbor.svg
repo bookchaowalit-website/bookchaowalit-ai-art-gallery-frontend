@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Quiet harbor</title>
+  <desc id="desc">A small harbor beneath a blue hour moon.</desc>
+  <rect width="1200" height="900" fill="#111a38"/>
+  <rect y="545" width="1200" height="355" fill="#182a4b"/>
+  <circle cx="880" cy="190" r="110" fill="#f5e3a2"/>
+  <path d="M0 550 190 390l140 120 160-210 220 250 170-120 320 120z" fill="#22375b"/>
+  <path d="M0 625h1200M0 700h1200M0 785h1200M0 855h1200" stroke="#37537b" stroke-width="4"/>
+  <path d="M245 580v-170h12v170zm-74-70h163v12H171z" fill="#ed8f67"/>
+  <path d="M610 720V455h12v265zm-102-165h228v13H508z" fill="#f5e3a2"/>
+  <path d="M550 720h138l-18 78H568z" fill="#ed8f67"/>
+  <path d="M785 625h210v17H785z" fill="#74d6dc"/>
+  <path d="M830 642h115l-42 45h-56z" fill="#74d6dc"/>
+  <g fill="#f5e3a2"><circle cx="190" cy="240" r="3"/><circle cx="330" cy="125" r="4"/><circle cx="1020" cy="340" r="3"/><circle cx="1100" cy="120" r="3"/></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Cobalt bloom</title>
+  <desc id="desc">A cobalt blue bloom painted on a white ceramic field.</desc>
+  <rect width="1200" height="900" fill="#f6f5f0"/>
+  <path d="M0 720c170-90 270-52 430 0s330 40 470-8 207-55 300-20v208H0z" fill="#d9e6e5"/>
+  <g fill="none" stroke="#124c85" stroke-width="20" stroke-linecap="round">
+    <path d="M610 770V420"/><path d="M610 520c-105-110-180-92-244-18"/><path d="M610 590c106-142 204-118 254-48"/>
+    <path d="M610 470c-20-124 15-221 103-280"/><path d="M610 470c22-113-25-205-113-263"/>
+  </g>
+  <g fill="#347cc0" stroke="#124c85" stroke-width="9"><ellipse cx="610" cy="285" rx="78" ry="135"/><ellipse cx="515" cy="345" rx="128" ry="62" transform="rotate(35 515 345)"/><ellipse cx="707" cy="355" rx="128" ry="62" transform="rotate(-35 707 355)"/><ellipse cx="610" cy="400" rx="62" ry="115" transform="rotate(90 610 400)"/></g>
+  <circle cx="610" cy="355" r="37" fill="#f3c14d" stroke="#124c85" stroke-width="9"/>
+  <path d="M170 120h210M170 155h130M900 160h150M900 195h90" stroke="#ec805d" stroke-width="9"/>
+</svg>

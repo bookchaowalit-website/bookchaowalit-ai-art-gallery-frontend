@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal garden</title>
+  <desc id="desc">Pixel plants growing through a dark terminal window.</desc>
+  <rect width="1200" height="900" fill="#07100c"/>
+  <path d="M90 110h1020v680H90z" fill="#0a1711" stroke="#82ed76" stroke-width="10"/>
+  <path d="M90 110h1020v86H90z" fill="#133021"/>
+  <circle cx="142" cy="152" r="15" fill="#fa5574"/><circle cx="190" cy="152" r="15" fill="#f5d15d"/><circle cx="238" cy="152" r="15" fill="#82ed76"/>
+  <path d="M160 270h290v25H160zm0 55h210v25H160zm0 55h360v25H160z" fill="#2ed8bb"/>
+  <path d="M185 510h36v122h-36zm-40 122h118v30H145zm110-80h36v80h-36zm-55-64h36v104h-36z" fill="#82ed76"/>
+  <path d="M650 670h350v28H650zm20-55h310v28H670zm55-55h218v28H725z" fill="#f5d15d"/>
+  <path d="M780 562v-110h36v110zm-82 0v-180h36v180zm170 0v-82h36v82zm-112-235h84v32h-84zm-58 65h34v32h-34zm136 4h34v32h-34z" fill="#3cc9ec"/>
+  <g stroke="#173d2c" stroke-width="3"><path d="M130 250h930M130 300h930M130 350h930M130 400h930M130 450h930M130 500h930M130 550h930M130 600h930M130 650h930M130 700h930"/><path d="M180 220v510M230 220v510M280 220v510M330 220v510M380 220v510M430 220v510M480 220v510M530 220v510M580 220v510M630 220v510M680 220v510M730 220v510M780 220v510M830 220v510M880 220v510M930 220v510M980 220v510"/></g>
+</svg>

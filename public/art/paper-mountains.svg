@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Paper mountains</title>
+  <desc id="desc">Folded paper mountains under a quiet dawn sky.</desc>
+  <rect width="1200" height="900" fill="#f4e9d5"/>
+  <circle cx="890" cy="210" r="112" fill="#efbd55"/>
+  <path d="M0 630 258 250l250 380z" fill="#8c6a9b"/>
+  <path d="m258 250 84 382H0z" fill="#b28db4"/>
+  <path d="m258 250 168 380H508z" fill="#684d7c"/>
+  <path d="m260 250 56 104 42-42 38 86 40-34 72 276H0z" fill="#e9d8ec"/>
+  <path d="M370 670 710 180l430 490z" fill="#4e7890"/>
+  <path d="m710 180 124 490H370z" fill="#769bad"/>
+  <path d="m710 180 238 490h192z" fill="#365f7c"/>
+  <path d="m708 180 91 110 56-55 57 110 64-55 164 380H370z" fill="#d5e0dc"/>
+  <path d="M0 670h1200v230H0z" fill="#ecceb4"/>
+  <path d="M0 710h1200M0 760h1200M0 810h1200" stroke="#d3a48c" stroke-width="5"/>
+  <path d="M105 700h180l-90 126zm865 0h150l-75 112z" fill="#f4e9d5"/>
+</svg>

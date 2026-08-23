@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Solar archive</title>
+  <desc id="desc">A catalog of solar diagrams and orbital marks.</desc>
+  <rect width="1200" height="900" fill="#f4f0df"/>
+  <circle cx="560" cy="410" r="185" fill="#f1c04c"/>
+  <circle cx="560" cy="410" r="285" fill="none" stroke="#ec805d" stroke-width="9" stroke-dasharray="3 22"/>
+  <circle cx="560" cy="410" r="380" fill="none" stroke="#286f8e" stroke-width="3"/>
+  <path d="M560 72v676M222 410h676" stroke="#1a3240" stroke-width="3"/>
+  <path d="m560 120 20 150-20 140-20-140zM820 410l-150 20-140-20 140-20z" fill="#f4f0df" stroke="#1a3240" stroke-width="7"/>
+  <circle cx="845" cy="410" r="20" fill="#ec805d"/><circle cx="560" cy="30" r="16" fill="#286f8e"/>
+  <path d="M86 800h1028" stroke="#1a3240" stroke-width="10"/>
+  <path d="M118 805v-54m54 54v-82m54 82v-38m54 38v-68m54 68v-48" stroke="#ec805d" stroke-width="10"/>
+  <path d="M860 805v-60m54 60v-92m54 92v-36m54 36v-75" stroke="#286f8e" stroke-width="10"/>
+</svg>
