@@ -181,6 +181,7 @@ export default function Home() {
               alt={selected.alt}
               fill
               priority
+              unoptimized
               sizes="(max-width: 900px) 100vw, 68vw"
             />
             <div className="hero-art__page-mark">{formatPage(selected.page)}</div>
@@ -301,7 +302,7 @@ export default function Home() {
               aria-label={`Open page ${piece.page}, ${piece.title}`}
             >
               <span className="art-index__media">
-                <Image src={piece.image} alt="" fill sizes="(max-width: 680px) 100vw, (max-width: 900px) 50vw, 32vw" />
+                <Image src={piece.image} alt="" fill unoptimized sizes="(max-width: 680px) 100vw, (max-width: 900px) 50vw, 32vw" />
                 <span className="art-index__page">{formatPage(piece.page)}</span>
               </span>
               <span className="art-index__caption">
