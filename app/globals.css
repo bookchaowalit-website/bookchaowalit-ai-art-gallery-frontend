@@ -734,3 +734,22 @@ input:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+
+.hero-art__page-mark {
+  z-index: 2;
+  background: #050505;
+  display: block;
+}
+
+.hero-copy__meta,
+.hero-copy__meta > span,
+.hero-copy__hint,
+.page-code {
+  color: #34423f;
+}
+
+.page-index > .rail-label,
+.signal-notes > .rail-label,
+.prompt-panel__label {
+  color: #b9c5c0;
+}

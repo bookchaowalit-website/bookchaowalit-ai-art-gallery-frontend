@@ -167,7 +167,7 @@ export default function Home() {
         <div className="masthead__page">P. {formatPage(selected.page)}</div>
       </header>
 
-      <div className="broadcast-line" aria-label="Gallery status">
+      <div className="broadcast-line" role="group" aria-label="Gallery status">
         <span className="broadcast-line__label">NOW SHOWING</span>
         <span>{selected.style.toUpperCase()}</span>
         <span className="broadcast-line__live">LOCAL / CURATED / NO BACKEND</span>
@@ -239,7 +239,7 @@ export default function Home() {
           <span>{filteredPieces.length} PAGES ONLINE</span>
         </div>
         <div className="control-deck__row">
-          <div className="style-filters" aria-label="Filter by style">
+          <div className="style-filters" role="group" aria-label="Filter by style">
             {styles.map((filter) => (
               <button
                 type="button"

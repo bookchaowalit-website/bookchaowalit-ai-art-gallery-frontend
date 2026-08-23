@@ -27,6 +27,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        {/* THESIS: the artwork leads a teletext transmission, refusing a generic gallery grid. OWN-WORLD: fixed broadcast black, cyan signal, yellow headlines, red reveal, numbered pages, and mono broadcast labels. STORY: scan the art, filter the signal, reveal a prompt, and favorite a study. FIRST VIEWPORT: masthead, selected art screen, page metadata, and direct controls share the first transmission frame. FORM: preserved teletext world, candidate 7 of 7, seed 52159fd7. FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance */}
         <Analytics />
         <SpeedInsights />
         {children}
